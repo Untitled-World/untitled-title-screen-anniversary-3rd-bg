@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "name": "untitled-title-screen-anniversary-3rd-bg",
+  "kind": "title_screen",
+  "mode": "child",
+  "childManaged": false,
+  "keyType": "bundle-name",
+  "urlTemplate": "https://untitled-world.github.io/untitled-title-screen-anniversary-3rd-bg/{path}",
+  "deliveryBaseUrl": "https://untitled-world.github.io/untitled-title-screen-anniversary-3rd-bg/",
+  "status": "ready"
+}
