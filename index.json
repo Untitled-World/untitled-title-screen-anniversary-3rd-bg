@@ -3,7 +3,7 @@
   "name": "untitled-title-screen-anniversary-3rd-bg",
   "kind": "title_screen",
   "assetVersion": "7.1.0.95",
-  "updatedAt": "2026-12-07T15:38:33.893843+00:00",
+  "updatedAt": "2026-12-08T03:49:34.075604+09:00",
   "bundleCount": 9,
   "fileCount": 133,
   "totalBytes": 171352380,
@@ -73,12 +73,13 @@
       "height": 512
     },
     {
-      "path": "anniversary_3rd_bg02/particle_line02.png",
+      "path": "anniversary_3rd_bg02/particle_line02-2.png",
       "bundleName": "title_screen/anniversary_3rd_bg02",
       "sha256": "5c60585d1a381f639d80e35632456e2542d9d76d8db679803b3a2f71bd122059",
       "size": 468,
       "width": 718,
-      "height": 13
+      "height": 13,
+      "sourceName": "particle_line02"
     },
     {
       "path": "anniversary_3rd_bg02/particle_line04.png",
@@ -97,12 +98,13 @@
       "height": 512
     },
     {
-      "path": "anniversary_3rd_bg02/particle_line02-2.png",
+      "path": "anniversary_3rd_bg02/particle_line02.png",
       "bundleName": "title_screen/anniversary_3rd_bg02",
       "sha256": "927d92ccace085fd3af15818de0d077ee1041a250d5b5f706ab31cae7b32a0cc",
       "size": 4078,
       "width": 736,
-      "height": 736
+      "height": 736,
+      "sourceName": "particle_line02-2"
     },
     {
       "path": "anniversary_3rd_bg02/tex_sekai_common_aura_v2_01.png",
@@ -257,12 +259,13 @@
       "height": 512
     },
     {
-      "path": "anniversary_3rd_bg04/tex_title_obi03.png",
+      "path": "anniversary_3rd_bg04/tex_title_obi03-2.png",
       "bundleName": "title_screen/anniversary_3rd_bg04",
       "sha256": "ba6cf8c2ac2711f18c3fbcfc67d4afc6fbeeac8f050c2e471665661333d56591",
       "size": 147608,
       "width": 2048,
-      "height": 99
+      "height": 99,
+      "sourceName": "tex_title_obi03"
     },
     {
       "path": "anniversary_3rd_bg04/tex_title_obi01-2.png",
@@ -273,12 +276,13 @@
       "height": 70
     },
     {
-      "path": "anniversary_3rd_bg04/tex_title_obi03-2.png",
+      "path": "anniversary_3rd_bg04/tex_title_obi03.png",
       "bundleName": "title_screen/anniversary_3rd_bg04",
       "sha256": "12312f8783622539277360bc09da07608306059fc7b367202f9f12a46a116438",
       "size": 148300,
       "width": 2048,
-      "height": 99
+      "height": 99,
+      "sourceName": "tex_title_obi03-2"
     },
     {
       "path": "anniversary_3rd_bg04/3rd_anv_title_04.mp4",
@@ -305,12 +309,13 @@
       "height": 512
     },
     {
-      "path": "anniversary_3rd_bg05/tex_clover.png",
+      "path": "anniversary_3rd_bg05/tex_clover-2.png",
       "bundleName": "title_screen/anniversary_3rd_bg05",
       "sha256": "5eeccdd807024ad9ceeccdce5f26cb2a0e19a75b9eba93cf9ca11c8aee3859c7",
       "size": 67949,
       "width": 508,
-      "height": 458
+      "height": 458,
+      "sourceName": "tex_clover"
     },
     {
       "path": "anniversary_3rd_bg05/tex_graphic-2.png",
@@ -345,12 +350,13 @@
       "height": 512
     },
     {
-      "path": "anniversary_3rd_bg05/tex_clover-2.png",
+      "path": "anniversary_3rd_bg05/tex_clover.png",
       "bundleName": "title_screen/anniversary_3rd_bg05",
       "sha256": "4265467473dbaaab301338198094a48ca1d8e2832819f1e6f74b4a166f2757d9",
       "size": 66853,
       "width": 512,
-      "height": 512
+      "height": 512,
+      "sourceName": "tex_clover-2"
     },
     {
       "path": "anniversary_3rd_bg05/3rd_anv_title_05.mp4",
@@ -505,12 +511,13 @@
       "height": 512
     },
     {
-      "path": "anniversary_3rd_bg07/tex_graphic2.png",
+      "path": "anniversary_3rd_bg07/tex_graphic2-2.png",
       "bundleName": "title_screen/anniversary_3rd_bg07",
       "sha256": "14b3c59cfab301be5c46eda7506a75be7f4e6ed6b56aedbff0abebabc018aaf2",
       "size": 53261,
       "width": 509,
-      "height": 245
+      "height": 245,
+      "sourceName": "tex_graphic2"
     },
     {
       "path": "anniversary_3rd_bg07/tex_graphic-2.png",
@@ -521,12 +528,13 @@
       "height": 243
     },
     {
-      "path": "anniversary_3rd_bg07/tex_graphic2-2.png",
+      "path": "anniversary_3rd_bg07/tex_graphic2.png",
       "bundleName": "title_screen/anniversary_3rd_bg07",
       "sha256": "a67e648555540acf31c83fb02b45e5be4f44316af97656793a897efdb12b6670",
       "size": 54718,
       "width": 512,
-      "height": 512
+      "height": 512,
+      "sourceName": "tex_graphic2-2"
     },
     {
       "path": "anniversary_3rd_bg07/tex_sekai_03.png",
@@ -569,12 +577,13 @@
       "height": 1327
     },
     {
-      "path": "anniversary_3rd_bg_built_in/tex_anniversary_3rd_bg_clowd14.png",
+      "path": "anniversary_3rd_bg_built_in/tex_anniversary_3rd_bg_clowd14-2.png",
       "bundleName": "title_screen/anniversary_3rd_bg_built_in",
       "sha256": "8c605057ff49611d8c750662279c0b06ef568e61a26a94784837e9eb24888739",
       "size": 40474,
       "width": 476,
-      "height": 136
+      "height": 136,
+      "sourceName": "tex_anniversary_3rd_bg_clowd14"
     },
     {
       "path": "anniversary_3rd_bg_built_in/tex_anniversary_3rd_bg_sky.png",
@@ -585,12 +594,13 @@
       "height": 1244
     },
     {
-      "path": "anniversary_3rd_bg_built_in/tex_anniversary_3rd_bg_clowd10.png",
+      "path": "anniversary_3rd_bg_built_in/tex_anniversary_3rd_bg_clowd10-2.png",
       "bundleName": "title_screen/anniversary_3rd_bg_built_in",
       "sha256": "21acb75ca6fce53630f14324a1dc30b55e1f7d7df2c5bc59fe9cbd2986844aad",
       "size": 60938,
       "width": 700,
-      "height": 136
+      "height": 136,
+      "sourceName": "tex_anniversary_3rd_bg_clowd10"
     },
     {
       "path": "anniversary_3rd_bg_built_in/tex_anniversary_6th_butterfly_02_2.png",
@@ -609,12 +619,13 @@
       "height": 1244
     },
     {
-      "path": "anniversary_3rd_bg_built_in/tex_anniversary_3rd_bg_line01.png",
+      "path": "anniversary_3rd_bg_built_in/tex_anniversary_3rd_bg_line01-2.png",
       "bundleName": "title_screen/anniversary_3rd_bg_built_in",
       "sha256": "59299f2c1d45b4625327ae7e6d9b08442032b4491ed452b21c8118bd51919b32",
       "size": 52318,
       "width": 1024,
-      "height": 104
+      "height": 104,
+      "sourceName": "tex_anniversary_3rd_bg_line01"
     },
     {
       "path": "anniversary_3rd_bg_built_in/tex_anniversary_3rd_bg_clowd12.png",
@@ -649,20 +660,22 @@
       "height": 512
     },
     {
-      "path": "anniversary_3rd_bg_built_in/tex_anniversary_3rd_bg_clowd10-2.png",
+      "path": "anniversary_3rd_bg_built_in/tex_anniversary_3rd_bg_clowd10.png",
       "bundleName": "title_screen/anniversary_3rd_bg_built_in",
       "sha256": "081d089c61eb5cfc5bb4c08c4ebed21153cd11d95d4e3dd607048b9f14a7741d",
       "size": 66048,
       "width": 700,
-      "height": 136
+      "height": 136,
+      "sourceName": "tex_anniversary_3rd_bg_clowd10-2"
     },
     {
-      "path": "anniversary_3rd_bg_built_in/tex_anniversary_3rd_bg_clowd13.png",
+      "path": "anniversary_3rd_bg_built_in/tex_anniversary_3rd_bg_clowd13-2.png",
       "bundleName": "title_screen/anniversary_3rd_bg_built_in",
       "sha256": "46f3fedb4912766613948f7b8f72eb8600c7ee072122366a8c73e86081d3a1f0",
       "size": 44333,
       "width": 496,
-      "height": 108
+      "height": 108,
+      "sourceName": "tex_anniversary_3rd_bg_clowd13"
     },
     {
       "path": "anniversary_3rd_bg_built_in/6th_logo_tex_05.png",
@@ -673,12 +686,13 @@
       "height": 256
     },
     {
-      "path": "anniversary_3rd_bg_built_in/tex_anniversary_3rd_bg_clowd06.png",
+      "path": "anniversary_3rd_bg_built_in/tex_anniversary_3rd_bg_clowd06-2.png",
       "bundleName": "title_screen/anniversary_3rd_bg_built_in",
       "sha256": "06a5387cc37d8c7669327bd475450e7ee561a1d1f8a8db942a037c52c4997896",
       "size": 10127,
       "width": 168,
-      "height": 48
+      "height": 48,
+      "sourceName": "tex_anniversary_3rd_bg_clowd06"
     },
     {
       "path": "anniversary_3rd_bg_built_in/tex_anniversary_3rd_bg_clowd12-2.png",
@@ -697,12 +711,13 @@
       "height": 512
     },
     {
-      "path": "anniversary_3rd_bg_built_in/tex_anniversary_3rd_bg_chara.png",
+      "path": "anniversary_3rd_bg_built_in/tex_anniversary_3rd_bg_chara-2.png",
       "bundleName": "title_screen/anniversary_3rd_bg_built_in",
       "sha256": "c5e1a3141ae0bb5e3eb95af27b21dde09af67d16aa7750ae10f795050cfa0b95",
       "size": 1012138,
       "width": 1510,
-      "height": 814
+      "height": 814,
+      "sourceName": "tex_anniversary_3rd_bg_chara"
     },
     {
       "path": "anniversary_3rd_bg_built_in/tex_triangle_glow_01.png",
@@ -729,12 +744,13 @@
       "height": 240
     },
     {
-      "path": "anniversary_3rd_bg_built_in/tex_anniversary_3rd_bg_chara-2.png",
+      "path": "anniversary_3rd_bg_built_in/tex_anniversary_3rd_bg_chara.png",
       "bundleName": "title_screen/anniversary_3rd_bg_built_in",
       "sha256": "277b8c1dd130e1083053f05afa5ef9b7920f71998fb83e2afbbfe9c98a7cf650",
       "size": 1137746,
       "width": 2048,
-      "height": 1244
+      "height": 1244,
+      "sourceName": "tex_anniversary_3rd_bg_chara-2"
     },
     {
       "path": "anniversary_3rd_bg_built_in/tex_anniversary_6th_butterfly_02_3.png",
@@ -753,20 +769,22 @@
       "height": 48
     },
     {
-      "path": "anniversary_3rd_bg_built_in/tex_anniversary_3rd_bg_clowd08.png",
+      "path": "anniversary_3rd_bg_built_in/tex_anniversary_3rd_bg_clowd08-2.png",
       "bundleName": "title_screen/anniversary_3rd_bg_built_in",
       "sha256": "2df5dfac3bb036ad731a743e6ee11d7bae6ef4c6f23251c9935c01e0132e79cf",
       "size": 141029,
       "width": 560,
-      "height": 252
+      "height": 252,
+      "sourceName": "tex_anniversary_3rd_bg_clowd08"
     },
     {
-      "path": "anniversary_3rd_bg_built_in/tex_anniversary_3rd_bg_clowd02.png",
+      "path": "anniversary_3rd_bg_built_in/tex_anniversary_3rd_bg_clowd02-2.png",
       "bundleName": "title_screen/anniversary_3rd_bg_built_in",
       "sha256": "68a2c9db13adb17113fa0f8c98b16e9de691dd40419f8b3551765b549b4fa71b",
       "size": 74165,
       "width": 512,
-      "height": 187
+      "height": 187,
+      "sourceName": "tex_anniversary_3rd_bg_clowd02"
     },
     {
       "path": "anniversary_3rd_bg_built_in/tex_anniversary_3rd_bg_tex_anniversary_3rd_bg.png",
@@ -777,12 +795,13 @@
       "height": 1024
     },
     {
-      "path": "anniversary_3rd_bg_built_in/tex_anniversary_3rd_bg_clowd04.png",
+      "path": "anniversary_3rd_bg_built_in/tex_anniversary_3rd_bg_clowd04-2.png",
       "bundleName": "title_screen/anniversary_3rd_bg_built_in",
       "sha256": "c0988d7fd06e635234b7af939d71e88ad382e157be072608aa9a20e613466f6f",
       "size": 42311,
       "width": 452,
-      "height": 124
+      "height": 124,
+      "sourceName": "tex_anniversary_3rd_bg_clowd04"
     },
     {
       "path": "anniversary_3rd_bg_built_in/tex_anniversary_3rd_bg_clowd05.png",
@@ -809,20 +828,22 @@
       "height": 35
     },
     {
-      "path": "anniversary_3rd_bg_built_in/tex_anniversary_3rd_bg_clowd06-2.png",
+      "path": "anniversary_3rd_bg_built_in/tex_anniversary_3rd_bg_clowd06.png",
       "bundleName": "title_screen/anniversary_3rd_bg_built_in",
       "sha256": "5699f367c25c4c1a3eeb1668353f633b0565a48a698cac96305ed354bdb97b83",
       "size": 10128,
       "width": 168,
-      "height": 48
+      "height": 48,
+      "sourceName": "tex_anniversary_3rd_bg_clowd06-2"
     },
     {
-      "path": "anniversary_3rd_bg_built_in/tex_anniversary_3rd_bg_clowd14-2.png",
+      "path": "anniversary_3rd_bg_built_in/tex_anniversary_3rd_bg_clowd14.png",
       "bundleName": "title_screen/anniversary_3rd_bg_built_in",
       "sha256": "3848f305378c04b28bde2d7eb37cd151b565af74c55894419f6318e1b6314b4e",
       "size": 42760,
       "width": 476,
-      "height": 136
+      "height": 136,
+      "sourceName": "tex_anniversary_3rd_bg_clowd14-2"
     },
     {
       "path": "anniversary_3rd_bg_built_in/tex_sekai_common_aura_v2_01.png",
@@ -897,20 +918,22 @@
       "height": 197
     },
     {
-      "path": "anniversary_3rd_bg_built_in/tex_anniversary_3rd_bg_clowd02-2.png",
+      "path": "anniversary_3rd_bg_built_in/tex_anniversary_3rd_bg_clowd02.png",
       "bundleName": "title_screen/anniversary_3rd_bg_built_in",
       "sha256": "56e3530c199e47fa8eff20385dc4720bebab63c27521ce48e471cd3938e3031e",
       "size": 74311,
       "width": 512,
-      "height": 187
+      "height": 187,
+      "sourceName": "tex_anniversary_3rd_bg_clowd02-2"
     },
     {
-      "path": "anniversary_3rd_bg_built_in/tex_anniversary_3rd_bg_clowd04-2.png",
+      "path": "anniversary_3rd_bg_built_in/tex_anniversary_3rd_bg_clowd04.png",
       "bundleName": "title_screen/anniversary_3rd_bg_built_in",
       "sha256": "fbf672cfda34f10b9178f93952e875a63207efd3e16c3271fd21ebc0d9eac8cc",
       "size": 44981,
       "width": 452,
-      "height": 124
+      "height": 124,
+      "sourceName": "tex_anniversary_3rd_bg_clowd04-2"
     },
     {
       "path": "anniversary_3rd_bg_built_in/tex_anniversary_3rd_bg_line02.png",
@@ -945,12 +968,13 @@
       "height": 512
     },
     {
-      "path": "anniversary_3rd_bg_built_in/tex_anniversary_3rd_bg_bg.png",
+      "path": "anniversary_3rd_bg_built_in/tex_anniversary_3rd_bg_bg-2.png",
       "bundleName": "title_screen/anniversary_3rd_bg_built_in",
       "sha256": "9ab695d379b3664d3cfc2b86d63557ee85b0030cd297585c0364d514026865a0",
       "size": 2380010,
       "width": 2048,
-      "height": 1244
+      "height": 1244,
+      "sourceName": "tex_anniversary_3rd_bg_bg"
     },
     {
       "path": "anniversary_3rd_bg_built_in/tex_anniversary_3rd_bg_clowd11-2.png",
@@ -969,12 +993,13 @@
       "height": 113
     },
     {
-      "path": "anniversary_3rd_bg_built_in/tex_anniversary_3rd_bg_clowd08-2.png",
+      "path": "anniversary_3rd_bg_built_in/tex_anniversary_3rd_bg_clowd08.png",
       "bundleName": "title_screen/anniversary_3rd_bg_built_in",
       "sha256": "715934df63bcdb2cd2fe1532a08a8f170ee3a7c1785e6a5d16badf39d06d8da2",
       "size": 142566,
       "width": 560,
-      "height": 252
+      "height": 252,
+      "sourceName": "tex_anniversary_3rd_bg_clowd08-2"
     },
     {
       "path": "anniversary_3rd_bg_built_in/tex_anniversary_3rd_bg_clowd05-2.png",
@@ -1001,12 +1026,13 @@
       "height": 512
     },
     {
-      "path": "anniversary_3rd_bg_built_in/tex_anniversary_3rd_bg_line01-2.png",
+      "path": "anniversary_3rd_bg_built_in/tex_anniversary_3rd_bg_line01.png",
       "bundleName": "title_screen/anniversary_3rd_bg_built_in",
       "sha256": "38f4ce1f39996911f3da80328470a0c4fa156db4d541459d7b000a0b23dd43c7",
       "size": 54209,
       "width": 1024,
-      "height": 104
+      "height": 104,
+      "sourceName": "tex_anniversary_3rd_bg_line01-2"
     },
     {
       "path": "anniversary_3rd_bg_built_in/tex_anniversary_3rd_bg_clowd01-2.png",
@@ -1017,12 +1043,13 @@
       "height": 144
     },
     {
-      "path": "anniversary_3rd_bg_built_in/tex_anniversary_3rd_bg_clowd13-2.png",
+      "path": "anniversary_3rd_bg_built_in/tex_anniversary_3rd_bg_clowd13.png",
       "bundleName": "title_screen/anniversary_3rd_bg_built_in",
       "sha256": "139c7917e4f16d36fbc6fc1c1de4b2c71b3fbe691d9396947b66eca02941c67a",
       "size": 47508,
       "width": 496,
-      "height": 108
+      "height": 108,
+      "sourceName": "tex_anniversary_3rd_bg_clowd13-2"
     },
     {
       "path": "anniversary_3rd_bg_built_in/6th_logo_tex_04.png",
@@ -1041,12 +1068,13 @@
       "height": 240
     },
     {
-      "path": "anniversary_3rd_bg_built_in/tex_anniversary_3rd_bg_bg-2.png",
+      "path": "anniversary_3rd_bg_built_in/tex_anniversary_3rd_bg_bg.png",
       "bundleName": "title_screen/anniversary_3rd_bg_built_in",
       "sha256": "ede481aec7fa9b6b74a9c64beae217cd47bd882fa6b02d6d542eb6c9f5e2a25e",
       "size": 2433900,
       "width": 2048,
-      "height": 1244
+      "height": 1244,
+      "sourceName": "tex_anniversary_3rd_bg_bg-2"
     },
     {
       "path": "anniversary_3rd_bg_built_in/tex_anniversary_3rd_bg_line02-2.png",
